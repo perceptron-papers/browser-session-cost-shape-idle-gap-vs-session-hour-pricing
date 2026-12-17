@@ -1,0 +1,162 @@
+{
+  "events": [
+    {
+      "t": "2026-12-16 21:12:59 EST",
+      "event": "start",
+      "org": "floo-org",
+      "gap_s": 330
+    },
+    {
+      "t": "2026-12-16 21:13:35 EST",
+      "event": "sandbox_created",
+      "sandbox_id": "sb-2d9a125ab0b2d9ce27c47b",
+      "create_wall_s": 35.164
+    },
+    {
+      "t": "2026-12-16 21:13:36 EST",
+      "event": "phase_script_written"
+    },
+    {
+      "t": "2026-12-16 21:13:41 EST",
+      "event": "phase_done",
+      "phase": "1",
+      "host_wall_s": 5.382,
+      "result": {
+        "phase": "1",
+        "browser_launch_s": 1.998,
+        "nav1_s": 0.603,
+        "title1": "Floo - Build, launch and run apps with AI",
+        "h1": "Cloud infrastructure for agents.",
+        "link_count": 68,
+        "nav2_s": 0.204,
+        "title2": "Pricing - Floo",
+        "pricing_mentions_sandbox_cpu": true,
+        "screenshot_bytes": 96411,
+        "storage_state_bytes": 36,
+        "ok": true,
+        "total_s": 4.337
+      },
+      "stderr_tail": ""
+    },
+    {
+      "t": "2026-12-16 21:13:41 EST",
+      "event": "gap_start",
+      "gap_s": 330
+    },
+    {
+      "t": "2026-12-16 21:19:12 EST",
+      "event": "files_listed_after_gap",
+      "files": [
+        "/session/out/extracted.json",
+        "/session/out/phase1_screenshot.png",
+        "/session/out/storage_state.json"
+      ]
+    },
+    {
+      "t": "2026-12-16 21:19:12 EST",
+      "event": "gap_end"
+    },
+    {
+      "t": "2026-12-16 21:19:15 EST",
+      "event": "phase_done",
+      "phase": "2",
+      "host_wall_s": 3.219,
+      "result": {
+        "phase": "2",
+        "browser_launch_s": 0.341,
+        "storage_state_loaded": true,
+        "prior_h1": "Cloud infrastructure for agents.",
+        "phase1_screenshot_bytes": 96411,
+        "nav_s": 0.664,
+        "title": "Pricing - Floo",
+        "h2_count": 9,
+        "screenshot_bytes": 96411,
+        "ok": true,
+        "total_s": 2.362
+      },
+      "stderr_tail": ""
+    },
+    {
+      "t": "2026-12-16 21:19:16 EST",
+      "event": "artifact_saved_locally",
+      "file": "phase1_screenshot.png",
+      "bytes": 96411
+    },
+    {
+      "t": "2026-12-16 21:19:16 EST",
+      "event": "artifact_saved_locally",
+      "file": "phase2_screenshot.png",
+      "bytes": 96411
+    },
+    {
+      "t": "2026-12-16 21:19:16 EST",
+      "event": "artifact_saved_locally",
+      "file": "extracted.json",
+      "bytes": 193
+    },
+    {
+      "t": "2026-12-16 21:19:16 EST",
+      "event": "terminate_called",
+      "sandbox_id": "sb-2d9a125ab0b2d9ce27c47b",
+      "session_wall_s": 376.704
+    },
+    {
+      "t": "2026-12-16 21:19:21 EST",
+      "event": "list_after_terminate_failed",
+      "error": "Error: This sandbox runs a GitHub Actions job: nothing reaches inside."
+    },
+    {
+      "t": "2026-12-16 21:19:21 EST",
+      "event": "done"
+    }
+  ],
+  "phases": [
+    {
+      "phase": "1",
+      "host_wall_s": 5.382,
+      "result": {
+        "phase": "1",
+        "browser_launch_s": 1.998,
+        "nav1_s": 0.603,
+        "title1": "Floo - Build, launch and run apps with AI",
+        "h1": "Cloud infrastructure for agents.",
+        "link_count": 68,
+        "nav2_s": 0.204,
+        "title2": "Pricing - Floo",
+        "pricing_mentions_sandbox_cpu": true,
+        "screenshot_bytes": 96411,
+        "storage_state_bytes": 36,
+        "ok": true,
+        "total_s": 4.337
+      },
+      "stderr_tail": ""
+    },
+    {
+      "phase": "2",
+      "host_wall_s": 3.219,
+      "result": {
+        "phase": "2",
+        "browser_launch_s": 0.341,
+        "storage_state_loaded": true,
+        "prior_h1": "Cloud infrastructure for agents.",
+        "phase1_screenshot_bytes": 96411,
+        "nav_s": 0.664,
+        "title": "Pricing - Floo",
+        "h2_count": 9,
+        "screenshot_bytes": 96411,
+        "ok": true,
+        "total_s": 2.362
+      },
+      "stderr_tail": ""
+    }
+  ],
+  "sandbox_id": "sb-2d9a125ab0b2d9ce27c47b",
+  "create_wall_s": 35.164,
+  "gap_actual_s": 330.0,
+  "files_after_gap": [
+    "/session/out/extracted.json",
+    "/session/out/phase1_screenshot.png",
+    "/session/out/storage_state.json"
+  ],
+  "session_wall_s": 376.704
+}
